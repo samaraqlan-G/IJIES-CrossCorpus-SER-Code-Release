@@ -57,3 +57,7 @@ No training architecture, preprocessing, evaluation algorithm or frozen schedule
 Data are obtained separately from their originators subject to their terms. The authors' public-code-release permission has been reported by the first author; selecting the precise open-source software license and checking any reused third-party code remains an explicit release gate. There is deliberately **no blanket license over datasets or their contents** in this candidate.
 
 A software license must be approved before a final public release; it is not inferred from the datasets' CC/ODbL licenses. See `docs/PUBLIC_RELEASE_CHECKLIST.md` and `docs/DATASET_LICENSES_AND_ATTRIBUTIONS.md`.
+
+## Third-party dependencies and software-license decision
+
+The dependency and code-provenance review is documented in [Third-party software notices](docs/THIRD_PARTY_NOTICES.md). The first-party [software-license decision](docs/SOFTWARE_LICENSE_DECISION.md) is still pending confirmation of the actual code copyright holders. No software `LICENSE` has yet been issued; public visibility should not be changed until that choice is made. The datasets, pretrained model and any other third-party software are not automatically licensed by the authors' code license.
