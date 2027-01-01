@@ -1,0 +1,35 @@
+{
+  "protocol_id": "IJIES-R2.4B-SSL-NEW-v1.0",
+  "status": "PRE-EXECUTION SPECIFICATION; NO EXPERIMENT RESULTS",
+  "comparison": "Frozen SSL encoder WavLM-Base-Plus; train identical downstream head recipes on source vs in-domain cohorts using frozen Stage-A and Stage-B manifests",
+  "model_id": "microsoft/wavlm-base-plus",
+  "huggingface_revision": "locked_at_first_feature_extraction_and_saved_with_results",
+  "audio": {
+    "sample_rate_hz": 16000,
+    "crop_or_zero_pad": "centered to 72000 samples / 4.5 s",
+    "feature_extractor_normalization": "official Hugging Face AutoFeatureExtractor; log exact resolved config",
+    "augmentation": "none for frozen embedding extraction; explicitly not the E3 PCEN/SpecAugment training recipe"
+  },
+  "representations": "last_hidden_state time pooling mean+standard_deviation over frame centers corresponding to nonzero-padded audio",
+  "encoder_weights_updated": false,
+  "six_labels": ["Angry", "Sad", "Neutral", "Happy", "Disgust", "Fear"],
+  "head": {"type":"two-layer MLP", "hidden_units":256, "activation":"GELU", "dropout":0.2,
+    "optimizer":"AdamW", "learning_rate":0.001, "weight_decay":0.01, "batch_size":64,
+    "max_epochs":100, "early_stopping_patience":15,
+    "checkpoint_criterion":"validation UAR improvement > 0.000001; ties retain earlier epoch",
+    "normalization":"featurewise train-only mean/std; fitted separately per training partition",
+    "class_weight":"train-only inverse frequency", "label_smoothing":0.0},
+  "model_seeds": [42,52,62],
+  "subset_seeds": [1001,1002,1003],
+  "stage_A": "full source vs full target training/validation; fixed full target test",
+  "stage_B": "per-class matched source/target training AND validation; full original fixed target test; full side reuses exact Stage-A head",
+  "inference": "UAR primary; macro-F1 secondary; prediction-level paired contrast; multiplicity controlled",
+  "reporting_guardrails": [
+    "Do not inspect test performance to choose hyperparameters or checkpoints",
+    "Do not describe as causal isolated architecture or size experiment",
+    "Keep MALEO utterance-level split limitations",
+    "Distinguish 3 independent model seeds from 9 crossed Stage-B pairs",
+    "No E3 outputs or frozen splits are modified by this new experiment",
+    "Do not call this experiment completed until 51 classifiers, 48 paired predictions and RELEASE_QA PASS are present"
+  ]
+}

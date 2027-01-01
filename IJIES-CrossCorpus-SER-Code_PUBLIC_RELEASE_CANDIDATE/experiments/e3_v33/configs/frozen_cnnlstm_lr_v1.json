@@ -1,0 +1,26 @@
+{
+  "pipeline_version": "3.1.0",
+  "selected_learning_rate": 0.00075,
+  "selection_criterion": "highest mean best validation UAR",
+  "selection_data": "E-SERAVD train/validation only",
+  "target_corpora_used_for_selection": false,
+  "model": "cnn_lstm_bottleneck",
+  "arf_mode": "pcen",
+  "wave_aug": true,
+  "spec_aug": true,
+  "label_smoothing": 0.0,
+  "candidate_learning_rates": [
+    1e-05,
+    5e-05,
+    0.0001,
+    0.00025,
+    0.0005,
+    0.00075,
+    0.001
+  ],
+  "selected_mean_best_val_uar": 0.5824483523424996,
+  "seeds": [
+    42
+  ],
+  "frozen_at_utc": "2026-09-30T07:08:21.168940+00:00"
+}

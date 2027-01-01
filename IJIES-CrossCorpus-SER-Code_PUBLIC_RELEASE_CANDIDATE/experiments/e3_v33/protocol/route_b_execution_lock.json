@@ -1,0 +1,44 @@
+{
+  "campaign_id": "IJIES_R2_3_ROUTE_B_V33_ALL5SEEDS_20261223",
+  "branch": "B_SAME_CODE_FIVE_SEED",
+  "original_v31_parity_proven": false,
+  "original_v31_results_pooled": false,
+  "approved_seeds": [
+    42,
+    52,
+    62,
+    72,
+    82
+  ],
+  "implementation": "ser_thesis_pipeline_v3_3_matched_domain_gap.py",
+  "source_script_sha256": "2ec4ae25db8aadc2d2053fcca7976a8562a8e6b79e3713e87794336d307cfc9a",
+  "new_runner_sha256": "1ed1eba17c045f5c52dc33d2759ba9ce138ca9dc2738b0c18be8baa2313a87b4",
+  "fixed_source_split_sha256": "954291995f1c73e8a86f91007d207facbf59b2095c51cae26a7102db2561d536",
+  "fit_count": 85,
+  "eval_count": 80,
+  "early_stop_patience": 30,
+  "lr_patience": 5,
+  "lr_initial": 0.00075,
+  "batch_size": 32,
+  "max_epochs": 100,
+  "label_smoothing": 0,
+  "stage_b_subset_seeds": [
+    1001,
+    1002,
+    1003
+  ],
+  "representation": "PCEN 16 kHz mono, 4.5s, 128 mel, n_fft=400 hop=160 center=False 448 frames; E3 bottleneck CNN-LSTM attention",
+  "operator_approval_status": "USER_REQUESTED_RUNNER_DESIGN; FULL_GPU_CAMPAIGN_NOT_YET_STARTED",
+  "repository_release": "PRIVATE until coauthor/license approval",
+  "checkpoints": "new isolated folder; saved by validation UAR only; >1e-6 tie tolerance",
+  "one_shot_gate": "All 85 models complete + exact unlock phrase before any frozen test scoring",
+  "notes": "New same-code 5-seed robustness series, not reproducing original v3.1 bit-identically.",
+  "group_fit_count": 30,
+  "group_pair_count": 30,
+  "group_train_seeds": [
+    42,
+    52,
+    62
+  ],
+  "group_protocol_file_sha256": "189ccd407935333022270294c444989adfa4c85b892a19eda0f8dbbd25ec4e93"
+}

@@ -1,0 +1,34 @@
+{
+  "status": "PRE-REGISTERED_FOLD_CANDIDATE_NOT_TRAINED",
+  "generator_sha256": "2c665f504aa3357f3c61ddc70506894d05bbe47467afc67bfefa4eb957fc1d48",
+  "seed": 20261223,
+  "n_folds": 5,
+  "datasets": [
+    "cremad",
+    "ravdess"
+  ],
+  "algorithm": "SHA256 speaker permutation, round-robin groups; test=group k, validation=next group, train=remaining groups",
+  "source_split_hashes": {
+    "cremad": "9ae0e3460e5b3e6b526fb216e608b7e4cb85fad5d9e7058d14a7750dea633d74",
+    "ravdess": "7aedd561118ba4fe00181ec489b0a8a947fe11c814ed5a3ea89528cbd538d7bf"
+  },
+  "fold_manifest_hashes": {
+    "cremad_speaker_fold_01.csv": "f33cc28ddda97632d1f131737943d105217b9d4dc453cb26a84d56acbafc2d80",
+    "cremad_speaker_fold_02.csv": "dc994e02414d69699f4d3d7ca8751510818ba4756bd94ec3a30af5c4194a4441",
+    "cremad_speaker_fold_03.csv": "9c37dd64cfba2a22fe61aa267e68ec26752639e4aea3e3ae4df728ecb7904bab",
+    "cremad_speaker_fold_04.csv": "4eba7e5447ce91e4801f5ff0ad8574626254e13a1b7efa44d20494fe3cbab262",
+    "cremad_speaker_fold_05.csv": "15e5b39b153e218c8c250f4c44d743dd6475fd2e4fa6f9b5db0c61561f9c245e",
+    "ravdess_speaker_fold_01.csv": "84b8adb93f8732c824aa7e4a0c32e30caddf42d3164446b1935619353e0ec126",
+    "ravdess_speaker_fold_02.csv": "c0ca6d8a02ba561aa1530204895fd824c8edbab2e4e419a646a24fed16c75b5f",
+    "ravdess_speaker_fold_03.csv": "d935473194f44c1dacc5b14e4e7b0e5b618ccd57ec5043aab015d91c180e1a5a",
+    "ravdess_speaker_fold_04.csv": "07a77f6e30912a9a6609e873902b8e948d6ad56b68d12044910a9b03a5ba7ec5",
+    "ravdess_speaker_fold_05.csv": "17efd49e6ec101db4627ed5a668f15176e886b76f4af2fb4b2fb5bd292767f75"
+  },
+  "passes": {
+    "all_speakers_unique_per_fold": true,
+    "all_six_labels_per_partition": true,
+    "each_speaker_appears_in_test_once": true
+  },
+  "note": "NEW supplementary speaker-held-out folds; not original historical fixed target test partitions. Includes private canonical paths; do not distribute.",
+  "limits": "No speaker similarity/identity adjudication beyond existing recorded speaker_id. Fold test speakers are unique, but training datasets across folds overlap."
+}

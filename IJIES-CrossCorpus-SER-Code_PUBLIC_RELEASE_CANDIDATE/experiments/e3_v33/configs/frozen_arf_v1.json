@@ -1,0 +1,19 @@
+{
+  "pipeline_version": "3.0.0",
+  "selected_arf": "pcen",
+  "selection_criterion": "highest mean best validation UAR",
+  "selection_data": "E-SERAVD train/validation only",
+  "target_corpora_used_for_selection": false,
+  "candidate_arf_modes": [
+    "none",
+    "highpass",
+    "preemphasis",
+    "spectral_gate",
+    "pcen"
+  ],
+  "selected_mean_best_val_uar": 0.2246981278387061,
+  "seeds": [
+    42
+  ],
+  "frozen_at_utc": "2026-09-28T14:11:16.043916+00:00"
+}

@@ -1,0 +1,86 @@
+seed,model_id,dataset,role,subset,stage_used,selection,status,frozen_test_access
+42,E3_source_full_seed42,E-SERAVD,source_full,full,A+B,source validation UAR,VERSION_BRIDGE_REFIT,PROHIBITED
+42,E3_MALEO_target_full_seed42,MALEO,target_full,full,A+B,target validation UAR,VERSION_BRIDGE_REFIT,PROHIBITED
+42,E3_RAVDESS_target_full_seed42,RAVDESS,target_full,full,A+B,target validation UAR,VERSION_BRIDGE_REFIT,PROHIBITED
+42,E3_CREMA-D_target_full_seed42,CREMA-D,target_full,full,A,target validation UAR,VERSION_BRIDGE_REFIT,PROHIBITED
+42,E3_EMO-DB_target_full_seed42,EMO-DB,target_full,full,A+B,target validation UAR,VERSION_BRIDGE_REFIT,PROHIBITED
+42,E3_MALEO_source_matched_subset1001_seed42,E-SERAVD,source_matched,1001,B,E-SERAVD matched validation UAR,VERSION_BRIDGE_REFIT,PROHIBITED
+42,E3_MALEO_source_matched_subset1002_seed42,E-SERAVD,source_matched,1002,B,E-SERAVD matched validation UAR,VERSION_BRIDGE_REFIT,PROHIBITED
+42,E3_MALEO_source_matched_subset1003_seed42,E-SERAVD,source_matched,1003,B,E-SERAVD matched validation UAR,VERSION_BRIDGE_REFIT,PROHIBITED
+42,E3_RAVDESS_source_matched_subset1001_seed42,E-SERAVD,source_matched,1001,B,E-SERAVD matched validation UAR,VERSION_BRIDGE_REFIT,PROHIBITED
+42,E3_RAVDESS_source_matched_subset1002_seed42,E-SERAVD,source_matched,1002,B,E-SERAVD matched validation UAR,VERSION_BRIDGE_REFIT,PROHIBITED
+42,E3_RAVDESS_source_matched_subset1003_seed42,E-SERAVD,source_matched,1003,B,E-SERAVD matched validation UAR,VERSION_BRIDGE_REFIT,PROHIBITED
+42,E3_CREMA-D_target_matched_subset1001_seed42,CREMA-D,target_matched,1001,B,CREMA-D matched validation UAR,VERSION_BRIDGE_REFIT,PROHIBITED
+42,E3_CREMA-D_target_matched_subset1002_seed42,CREMA-D,target_matched,1002,B,CREMA-D matched validation UAR,VERSION_BRIDGE_REFIT,PROHIBITED
+42,E3_CREMA-D_target_matched_subset1003_seed42,CREMA-D,target_matched,1003,B,CREMA-D matched validation UAR,VERSION_BRIDGE_REFIT,PROHIBITED
+42,E3_EMO-DB_source_matched_subset1001_seed42,E-SERAVD,source_matched,1001,B,E-SERAVD matched validation UAR,VERSION_BRIDGE_REFIT,PROHIBITED
+42,E3_EMO-DB_source_matched_subset1002_seed42,E-SERAVD,source_matched,1002,B,E-SERAVD matched validation UAR,VERSION_BRIDGE_REFIT,PROHIBITED
+42,E3_EMO-DB_source_matched_subset1003_seed42,E-SERAVD,source_matched,1003,B,E-SERAVD matched validation UAR,VERSION_BRIDGE_REFIT,PROHIBITED
+52,E3_source_full_seed52,E-SERAVD,source_full,full,A+B,source validation UAR,VERSION_BRIDGE_REFIT,PROHIBITED
+52,E3_MALEO_target_full_seed52,MALEO,target_full,full,A+B,target validation UAR,VERSION_BRIDGE_REFIT,PROHIBITED
+52,E3_RAVDESS_target_full_seed52,RAVDESS,target_full,full,A+B,target validation UAR,VERSION_BRIDGE_REFIT,PROHIBITED
+52,E3_CREMA-D_target_full_seed52,CREMA-D,target_full,full,A,target validation UAR,VERSION_BRIDGE_REFIT,PROHIBITED
+52,E3_EMO-DB_target_full_seed52,EMO-DB,target_full,full,A+B,target validation UAR,VERSION_BRIDGE_REFIT,PROHIBITED
+52,E3_MALEO_source_matched_subset1001_seed52,E-SERAVD,source_matched,1001,B,E-SERAVD matched validation UAR,VERSION_BRIDGE_REFIT,PROHIBITED
+52,E3_MALEO_source_matched_subset1002_seed52,E-SERAVD,source_matched,1002,B,E-SERAVD matched validation UAR,VERSION_BRIDGE_REFIT,PROHIBITED
+52,E3_MALEO_source_matched_subset1003_seed52,E-SERAVD,source_matched,1003,B,E-SERAVD matched validation UAR,VERSION_BRIDGE_REFIT,PROHIBITED
+52,E3_RAVDESS_source_matched_subset1001_seed52,E-SERAVD,source_matched,1001,B,E-SERAVD matched validation UAR,VERSION_BRIDGE_REFIT,PROHIBITED
+52,E3_RAVDESS_source_matched_subset1002_seed52,E-SERAVD,source_matched,1002,B,E-SERAVD matched validation UAR,VERSION_BRIDGE_REFIT,PROHIBITED
+52,E3_RAVDESS_source_matched_subset1003_seed52,E-SERAVD,source_matched,1003,B,E-SERAVD matched validation UAR,VERSION_BRIDGE_REFIT,PROHIBITED
+52,E3_CREMA-D_target_matched_subset1001_seed52,CREMA-D,target_matched,1001,B,CREMA-D matched validation UAR,VERSION_BRIDGE_REFIT,PROHIBITED
+52,E3_CREMA-D_target_matched_subset1002_seed52,CREMA-D,target_matched,1002,B,CREMA-D matched validation UAR,VERSION_BRIDGE_REFIT,PROHIBITED
+52,E3_CREMA-D_target_matched_subset1003_seed52,CREMA-D,target_matched,1003,B,CREMA-D matched validation UAR,VERSION_BRIDGE_REFIT,PROHIBITED
+52,E3_EMO-DB_source_matched_subset1001_seed52,E-SERAVD,source_matched,1001,B,E-SERAVD matched validation UAR,VERSION_BRIDGE_REFIT,PROHIBITED
+52,E3_EMO-DB_source_matched_subset1002_seed52,E-SERAVD,source_matched,1002,B,E-SERAVD matched validation UAR,VERSION_BRIDGE_REFIT,PROHIBITED
+52,E3_EMO-DB_source_matched_subset1003_seed52,E-SERAVD,source_matched,1003,B,E-SERAVD matched validation UAR,VERSION_BRIDGE_REFIT,PROHIBITED
+62,E3_source_full_seed62,E-SERAVD,source_full,full,A+B,source validation UAR,VERSION_BRIDGE_REFIT,PROHIBITED
+62,E3_MALEO_target_full_seed62,MALEO,target_full,full,A+B,target validation UAR,VERSION_BRIDGE_REFIT,PROHIBITED
+62,E3_RAVDESS_target_full_seed62,RAVDESS,target_full,full,A+B,target validation UAR,VERSION_BRIDGE_REFIT,PROHIBITED
+62,E3_CREMA-D_target_full_seed62,CREMA-D,target_full,full,A,target validation UAR,VERSION_BRIDGE_REFIT,PROHIBITED
+62,E3_EMO-DB_target_full_seed62,EMO-DB,target_full,full,A+B,target validation UAR,VERSION_BRIDGE_REFIT,PROHIBITED
+62,E3_MALEO_source_matched_subset1001_seed62,E-SERAVD,source_matched,1001,B,E-SERAVD matched validation UAR,VERSION_BRIDGE_REFIT,PROHIBITED
+62,E3_MALEO_source_matched_subset1002_seed62,E-SERAVD,source_matched,1002,B,E-SERAVD matched validation UAR,VERSION_BRIDGE_REFIT,PROHIBITED
+62,E3_MALEO_source_matched_subset1003_seed62,E-SERAVD,source_matched,1003,B,E-SERAVD matched validation UAR,VERSION_BRIDGE_REFIT,PROHIBITED
+62,E3_RAVDESS_source_matched_subset1001_seed62,E-SERAVD,source_matched,1001,B,E-SERAVD matched validation UAR,VERSION_BRIDGE_REFIT,PROHIBITED
+62,E3_RAVDESS_source_matched_subset1002_seed62,E-SERAVD,source_matched,1002,B,E-SERAVD matched validation UAR,VERSION_BRIDGE_REFIT,PROHIBITED
+62,E3_RAVDESS_source_matched_subset1003_seed62,E-SERAVD,source_matched,1003,B,E-SERAVD matched validation UAR,VERSION_BRIDGE_REFIT,PROHIBITED
+62,E3_CREMA-D_target_matched_subset1001_seed62,CREMA-D,target_matched,1001,B,CREMA-D matched validation UAR,VERSION_BRIDGE_REFIT,PROHIBITED
+62,E3_CREMA-D_target_matched_subset1002_seed62,CREMA-D,target_matched,1002,B,CREMA-D matched validation UAR,VERSION_BRIDGE_REFIT,PROHIBITED
+62,E3_CREMA-D_target_matched_subset1003_seed62,CREMA-D,target_matched,1003,B,CREMA-D matched validation UAR,VERSION_BRIDGE_REFIT,PROHIBITED
+62,E3_EMO-DB_source_matched_subset1001_seed62,E-SERAVD,source_matched,1001,B,E-SERAVD matched validation UAR,VERSION_BRIDGE_REFIT,PROHIBITED
+62,E3_EMO-DB_source_matched_subset1002_seed62,E-SERAVD,source_matched,1002,B,E-SERAVD matched validation UAR,VERSION_BRIDGE_REFIT,PROHIBITED
+62,E3_EMO-DB_source_matched_subset1003_seed62,E-SERAVD,source_matched,1003,B,E-SERAVD matched validation UAR,VERSION_BRIDGE_REFIT,PROHIBITED
+72,E3_source_full_seed72,E-SERAVD,source_full,full,A+B,source validation UAR,PROPOSED_RETRAIN,PROHIBITED
+72,E3_MALEO_target_full_seed72,MALEO,target_full,full,A+B,target validation UAR,PROPOSED_RETRAIN,PROHIBITED
+72,E3_RAVDESS_target_full_seed72,RAVDESS,target_full,full,A+B,target validation UAR,PROPOSED_RETRAIN,PROHIBITED
+72,E3_CREMA-D_target_full_seed72,CREMA-D,target_full,full,A,target validation UAR,PROPOSED_RETRAIN,PROHIBITED
+72,E3_EMO-DB_target_full_seed72,EMO-DB,target_full,full,A+B,target validation UAR,PROPOSED_RETRAIN,PROHIBITED
+72,E3_MALEO_source_matched_subset1001_seed72,E-SERAVD,source_matched,1001,B,E-SERAVD matched validation UAR,PROPOSED_RETRAIN,PROHIBITED
+72,E3_MALEO_source_matched_subset1002_seed72,E-SERAVD,source_matched,1002,B,E-SERAVD matched validation UAR,PROPOSED_RETRAIN,PROHIBITED
+72,E3_MALEO_source_matched_subset1003_seed72,E-SERAVD,source_matched,1003,B,E-SERAVD matched validation UAR,PROPOSED_RETRAIN,PROHIBITED
+72,E3_RAVDESS_source_matched_subset1001_seed72,E-SERAVD,source_matched,1001,B,E-SERAVD matched validation UAR,PROPOSED_RETRAIN,PROHIBITED
+72,E3_RAVDESS_source_matched_subset1002_seed72,E-SERAVD,source_matched,1002,B,E-SERAVD matched validation UAR,PROPOSED_RETRAIN,PROHIBITED
+72,E3_RAVDESS_source_matched_subset1003_seed72,E-SERAVD,source_matched,1003,B,E-SERAVD matched validation UAR,PROPOSED_RETRAIN,PROHIBITED
+72,E3_CREMA-D_target_matched_subset1001_seed72,CREMA-D,target_matched,1001,B,CREMA-D matched validation UAR,PROPOSED_RETRAIN,PROHIBITED
+72,E3_CREMA-D_target_matched_subset1002_seed72,CREMA-D,target_matched,1002,B,CREMA-D matched validation UAR,PROPOSED_RETRAIN,PROHIBITED
+72,E3_CREMA-D_target_matched_subset1003_seed72,CREMA-D,target_matched,1003,B,CREMA-D matched validation UAR,PROPOSED_RETRAIN,PROHIBITED
+72,E3_EMO-DB_source_matched_subset1001_seed72,E-SERAVD,source_matched,1001,B,E-SERAVD matched validation UAR,PROPOSED_RETRAIN,PROHIBITED
+72,E3_EMO-DB_source_matched_subset1002_seed72,E-SERAVD,source_matched,1002,B,E-SERAVD matched validation UAR,PROPOSED_RETRAIN,PROHIBITED
+72,E3_EMO-DB_source_matched_subset1003_seed72,E-SERAVD,source_matched,1003,B,E-SERAVD matched validation UAR,PROPOSED_RETRAIN,PROHIBITED
+82,E3_source_full_seed82,E-SERAVD,source_full,full,A+B,source validation UAR,PROPOSED_RETRAIN,PROHIBITED
+82,E3_MALEO_target_full_seed82,MALEO,target_full,full,A+B,target validation UAR,PROPOSED_RETRAIN,PROHIBITED
+82,E3_RAVDESS_target_full_seed82,RAVDESS,target_full,full,A+B,target validation UAR,PROPOSED_RETRAIN,PROHIBITED
+82,E3_CREMA-D_target_full_seed82,CREMA-D,target_full,full,A,target validation UAR,PROPOSED_RETRAIN,PROHIBITED
+82,E3_EMO-DB_target_full_seed82,EMO-DB,target_full,full,A+B,target validation UAR,PROPOSED_RETRAIN,PROHIBITED
+82,E3_MALEO_source_matched_subset1001_seed82,E-SERAVD,source_matched,1001,B,E-SERAVD matched validation UAR,PROPOSED_RETRAIN,PROHIBITED
+82,E3_MALEO_source_matched_subset1002_seed82,E-SERAVD,source_matched,1002,B,E-SERAVD matched validation UAR,PROPOSED_RETRAIN,PROHIBITED
+82,E3_MALEO_source_matched_subset1003_seed82,E-SERAVD,source_matched,1003,B,E-SERAVD matched validation UAR,PROPOSED_RETRAIN,PROHIBITED
+82,E3_RAVDESS_source_matched_subset1001_seed82,E-SERAVD,source_matched,1001,B,E-SERAVD matched validation UAR,PROPOSED_RETRAIN,PROHIBITED
+82,E3_RAVDESS_source_matched_subset1002_seed82,E-SERAVD,source_matched,1002,B,E-SERAVD matched validation UAR,PROPOSED_RETRAIN,PROHIBITED
+82,E3_RAVDESS_source_matched_subset1003_seed82,E-SERAVD,source_matched,1003,B,E-SERAVD matched validation UAR,PROPOSED_RETRAIN,PROHIBITED
+82,E3_CREMA-D_target_matched_subset1001_seed82,CREMA-D,target_matched,1001,B,CREMA-D matched validation UAR,PROPOSED_RETRAIN,PROHIBITED
+82,E3_CREMA-D_target_matched_subset1002_seed82,CREMA-D,target_matched,1002,B,CREMA-D matched validation UAR,PROPOSED_RETRAIN,PROHIBITED
+82,E3_CREMA-D_target_matched_subset1003_seed82,CREMA-D,target_matched,1003,B,CREMA-D matched validation UAR,PROPOSED_RETRAIN,PROHIBITED
+82,E3_EMO-DB_source_matched_subset1001_seed82,E-SERAVD,source_matched,1001,B,E-SERAVD matched validation UAR,PROPOSED_RETRAIN,PROHIBITED
+82,E3_EMO-DB_source_matched_subset1002_seed82,E-SERAVD,source_matched,1002,B,E-SERAVD matched validation UAR,PROPOSED_RETRAIN,PROHIBITED
+82,E3_EMO-DB_source_matched_subset1003_seed82,E-SERAVD,source_matched,1003,B,E-SERAVD matched validation UAR,PROPOSED_RETRAIN,PROHIBITED

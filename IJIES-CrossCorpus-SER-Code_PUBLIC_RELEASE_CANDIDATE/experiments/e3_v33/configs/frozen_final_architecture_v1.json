@@ -1,0 +1,19 @@
+{
+  "pipeline_version": "3.1.0",
+  "selected_model": "cnn_lstm_attention",
+  "bottleneck": true,
+  "attention": true,
+  "arf_mode": "pcen",
+  "learning_rate": 0.00075,
+  "selection_criterion": "mean source-validation UAR after frozen-LR confirmation",
+  "bottleneck_mean_val_uar": 0.5490417203865158,
+  "attention_mean_val_uar": 0.5925777474511061,
+  "delta_attention_mean": 0.043536027064590366,
+  "decision": "attention retained",
+  "seeds": [
+    42,
+    52,
+    62
+  ],
+  "frozen_at_utc": "2026-10-01T13:14:17.367147+00:00"
+}

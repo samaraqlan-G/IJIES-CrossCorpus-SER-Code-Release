@@ -1,0 +1,74 @@
+{
+  "v3_2_sha256": "16b091c2bbe5531314fffaf9662b628915dfe9da8e31eaa3f5cbfea1307e276e",
+  "v3_3_sha256": "2ec4ae25db8aadc2d2053fcca7976a8562a8e6b79e3713e87794336d307cfc9a",
+  "critical_ast_methods": [
+    {
+      "method": "SERThesisPipeline.pad_or_center_crop",
+      "v3_2_present": true,
+      "v3_3_present": true,
+      "AST_equal": true
+    },
+    {
+      "method": "SERThesisPipeline.waveform_augment",
+      "v3_2_present": true,
+      "v3_3_present": true,
+      "AST_equal": true
+    },
+    {
+      "method": "SERThesisPipeline.waveform_to_feature",
+      "v3_2_present": true,
+      "v3_3_present": true,
+      "AST_equal": true
+    },
+    {
+      "method": "SERThesisPipeline.spec_augment",
+      "v3_2_present": true,
+      "v3_3_present": true,
+      "AST_equal": true
+    },
+    {
+      "method": "SERThesisPipeline.build_cnn_lstm_bottleneck",
+      "v3_2_present": true,
+      "v3_3_present": true,
+      "AST_equal": true
+    },
+    {
+      "method": "SERThesisPipeline.compile_model",
+      "v3_2_present": true,
+      "v3_3_present": true,
+      "AST_equal": true
+    },
+    {
+      "method": "SERThesisPipeline.train_one",
+      "v3_2_present": true,
+      "v3_3_present": true,
+      "AST_equal": true
+    },
+    {
+      "method": "SERSequence._make_feature",
+      "v3_2_present": true,
+      "v3_3_present": true,
+      "AST_equal": true
+    },
+    {
+      "method": "ResumableTrainingControl.on_epoch_end",
+      "v3_2_present": true,
+      "v3_3_present": true,
+      "AST_equal": true
+    },
+    {
+      "method": "SERThesisPipeline._configure_tf",
+      "v3_2_present": true,
+      "v3_3_present": true,
+      "AST_equal": true
+    },
+    {
+      "method": "SERThesisPipeline._load_frozen_preprocessing",
+      "v3_2_present": true,
+      "v3_3_present": true,
+      "AST_equal": true
+    }
+  ],
+  "v3_1_full_executable_available": false,
+  "conclusion": "11 critical methods identical between preserved v3.2 and v3.3; cannot infer v3.1 parity."
+}

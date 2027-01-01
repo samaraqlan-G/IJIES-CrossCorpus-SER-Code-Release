@@ -1,0 +1,8 @@
+# Proposed new-run versions; not evidence of the historical E3 environment.
+# Check compatibility in your current Colab runtime before full execution.
+transformers>=4.46,<5
+huggingface-hub>=0.25,<1
+soundfile>=0.12,<1
+scipy>=1.11,<2
+numpy>=1.26,<3
+# torch normally comes with the Colab GPU runtime; do not reinstall it blindly.
