@@ -1,7 +1,13 @@
-# IJIES Paper 2 — Cross-Corpus SER: Code-Only Reproducibility Candidate
+# Cross-Corpus Speech Emotion Recognition — Research Code
 
-> **RELEASE CANDIDATE — NOT YET APPROVED FOR PUBLICATION.**
-> This is a newly assembled code-only package with no original dataset audio, no model weights, no per-utterance predictions, and no historical Git commits. Check code ownership and the final publication license before making any repository public.
+This repository contains the research code and experimental
+configurations supporting the associated IJIES manuscript.
+
+The repository provides a code-only reproducibility package.
+Original dataset audio, model weights, per-utterance predictions,
+and private research archives are excluded.
+
+**Software license:** [MIT License](LICENSE)
 
 Associated manuscript: *Diagnosing Cross-Corpus Speech Emotion Recognition with Size-Matched Same-Test Controls and Hierarchical Uncertainty Analysis* (IJIES revision, manuscript 20268092).
 
@@ -46,15 +52,42 @@ python scripts/verify_code_only.py
 
 This package was derived from the independently verified private full repository. To avoid publishing the original Colab Drive directory structure, **only default path strings** were changed in three scripts:
 
-- `experiments/e3_v33/e3_route_b_runner.py`: `--project-root` default -> `.`.
-- `experiments/e3_v33/ser_thesis_pipeline_v3_3_matched_domain_gap.py`: project-root default -> `.`.
-- `experiments/wavlm/ssl_wavlm_runner.py`: output/audio-root defaults -> `./results/wavlm` and `./data/six_class`.
+## Software License
 
-No training architecture, preprocessing, evaluation algorithm or frozen schedule is intentionally modified. The original unmodified code remains in the private research archive. **The current package is an adapted redistribution of those recorded implementations, not a byte-identical dump.**
+The repository includes an [MIT License](LICENSE) for the
+authors' original software contributions.
 
-## Availability, copyright and citations
+Copyright (c) 2027 Samar Gamil Ahmed Aqlan Al-dubai
 
-Data are obtained separately from their originators subject to their terms. The authors' public-code-release permission has been reported by the first author; selecting the precise open-source software license and checking any reused third-party code remains an explicit release gate. There is deliberately **no blanket license over datasets or their contents** in this candidate.
+## Dataset Availability
+
+The datasets used in this research must be obtained independently
+from their respective providers, subject to their original
+licensing and access conditions.
+
+- E-SERAVD
+- MALEO
+- RAVDESS
+- CREMA-D
+- EMO-DB
+
+See [Dataset Licenses and Attributions](docs/DATASET_LICENSES_AND_ATTRIBUTIONS.md).
+
+## Third-Party Software
+
+Third-party libraries, pretrained models, and external resources
+remain subject to their respective licenses and terms of use.
+
+The MIT License does not extend to third-party datasets,
+pretrained model weights, or external software.
+
+See [Third-Party Software Notices](docs/THIRD_PARTY_NOTICES.md).
+
+## Citation
+
+If you use this research code in your academic work, please
+cite the associated manuscript and the relevant original
+dataset publications.
 
 A software license must be approved before a final public release; it is not inferred from the datasets' CC/ODbL licenses. See `docs/PUBLIC_RELEASE_CHECKLIST.md` and `docs/DATASET_LICENSES_AND_ATTRIBUTIONS.md`.
 
